@@ -1,0 +1,307 @@
+:root{/* paleta de cores */
+    
+    --roxo1: #440853;
+    --roxo2: #5a138a;
+    --roxo3: #8a2ec7;
+    --manteiga: rgb(240, 230, 141);
+}
+    
+    /* parte 1 */
+body{
+    background-color: var(--manteiga);
+}
+h1{
+    text-align: center;
+    color: rgb(211, 53, 231);
+    text-shadow: 4px 5px 0 #440853;
+}
+.ti-1{
+    background-color: rgb(90, 25, 175);
+    background-image: linear-gradient(335deg,#8a2ec7,#5a138a);
+    border-radius: 380%;
+    border: rgb(68, 38, 95);
+}
+.ti-2 {
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+}
+a{
+    color: var(--manteiga);
+}
+
+
+/* parte 2 */
+.des h2{
+    text-decoration: underline dotted var(--roxo3) 7px;
+    text-align: right;
+}
+.des p{
+    text-transform: uppercase;
+    text-align: center;
+    word-spacing: 15px;
+    line-height: 1.1;
+    text-indent: 7px;
+    
+}
+
+.des p::first-letter {
+  font-size: 5.0em;
+  color: #4F46E5;
+  float: calc(6);
+  
+}
+.des p::first-line {
+  font-weight: bold;
+}
+img{
+    width: 400px;
+    height: 250px;
+}
+.foto img{
+    width:400px;
+    height: 250px;
+    float: left;
+    margin: 0 12px 8px 0;
+}
+.foto {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.foto figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 14px;
+  color: var(--roxo1);
+  background: #c78ad8;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+.foto:hover figcaption {
+  transform: translateY(0);
+}
+.titulo {
+    color: var(--roxo1);
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: underline wavy #EC4899;
+}
+ul {
+  font-size: 16px;
+}
+mark{
+    color: var(--roxo3);
+}
+/* parte 3 */
+button{
+    color: #390447;
+    border-radius: 12px;
+    
+}
+.botao {
+  background: #a742c4;
+  color: #f7f4f8;
+  padding: 13px 26px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.botao:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 22px -8px rgba(162, 14, 231, 0.664);
+}
+.botao:active {
+  transform: translateY(-2px) scale(0.97);
+}
+
+
+.per{
+    font-family: "Comic Sans MS", cursive;
+    font-size: 18px;
+    font-weight: 300;
+    text-decoration: underline;
+    /* background-color: #b260d8; */
+    margin-left: auto;
+    margin-right: 40px;
+    text-align: right;
+}
+
+.pergunta {
+  border: 1.5px solid #9a29ce;
+  border-radius: 18px;
+  padding: 14px 16px;
+  
+ 
+}
+.pergunta[open] {
+  border-color: #b260d8;
+}
+summary::after {
+  content: "▾";
+  float: right;
+  transition: transform 0.25s;
+}
+.pergunta[open] summary::after {
+  transform: rotate(180deg);
+}
+
+
+details {
+  max-width: 600px; /* Define o tamanho máximo da caixa (pode mudar para 500px ou 700px) */
+  margin-bottom: 10px; /* Espaço entre uma caixa e outra */
+  padding: 10px 15px; /* Deixa a altura da caixa mais compacta */
+  border: 1px solid #4a148c; /* Cor da borda combinando com seu botão */
+  border-radius: 12px;
+  width: 350px; 
+  margin-left: auto; 
+  margin-right: 40px;
+  
+}
+
+summary {
+  font-size: 16px; /* Ajusta o tamanho da letra da pergunta */
+  cursor: pointer;
+  
+}
+.pergunta p {
+    background-color: #bc90da;
+    border-width: 100px;
+}
+
+/* parte 4 */
+
+.camera {
+  display: flex;
+  width: 35px; 
+  margin-left: auto; 
+  margin-right: 40px;
+  flex-direction: row-reverse;
+  
+}
+.camera input { position: absolute; opacity: 0; }
+.camera label {
+  font-size: 34px;
+  color: #CBD5E1;
+  cursor: pointer;
+  transition: 0.15s;
+  
+}
+/* pinta a camera E as anteriores */
+label:hover, label:hover ~ label,
+input:checked ~ label {
+  color: #F59E0B;
+  background-color: #58076e;
+}
+
+.notas h3{
+  color: #a637c2;
+  text-align: right;
+}
+
+
+
+/* card*/
+.card-destaque {
+  background-color: #e5e0c2; 
+  border: 2px solid #8E24AA; 
+  border-radius: 20px;
+  padding: 60px;
+  max-width: 450px; 
+  text-align: center; 
+  margin: 10px 0; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); 
+  
+}
+
+.card-destaque h3 {
+  color: #3B0A45; 
+  font-family: Georgia, serif; 
+  font-size: 29px;
+  margin-top: 0;
+  margin-bottom: 17px;
+}
+
+.card-destaque p {
+  color: #222222;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.botao-card {
+  display: inline-block;
+  background-color: #8E24AA; 
+  color: #FFFFFF; 
+  text-decoration: none; /* Tira o sublinhado do link */
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 25px; 
+  transition: background-color 0.3s;
+}
+
+.botao-card:hover {
+  background-color: #6A1B9A; 
+}
+
+/* organizacao do meio */
+.davi{
+  display: grid;
+  grid-template-columns:repeat(2,1fr) ;
+  gap: 20px;
+}
+
+.perguntas{
+  width: 350px;
+  margin-left: auto; 
+}
+
+.concurso {
+  min-width: auto;
+  margin-left: 10px;
+  margin-right: 0;
+}
+.per-a{
+  margin-right: 950px;
+}
+per-b{
+  min-width: auto;
+  margin-left: 10px;
+  margin-right: 0;
+  
+}
+
+.body {
+    background-color:#faf9f6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* parte 5 */
+.rodape{
+  background-color: #ce78ce;
+}
+footer{
+  background-color: #ecc545;
+}
+.pink{
+  background-color: #ce78ce;
+}

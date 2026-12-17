@@ -1,0 +1,34 @@
+:root{/* paleta de cores */
+    
+    --rosa: #f66483;
+    --marrom: #fc8a2d;
+    --verde: #9e9820;
+    --manteiga: rgb(240, 230, 141);
+}
+    /* parte 1 */
+body{
+    background-color: var(--manteiga);
+}
+h1{
+    text-align: center;
+    color: rgb(252,158,45);
+    text-shadow: 4px 5px 0 #f9c12f;
+}
+.ti-1{
+    background-color: rgb(158,152,32);
+    background-image: linear-gradient(335deg,#ff9846,#da1c5c);
+    border-radius: 380%;
+    border: rgb(68, 38, 95);
+}
+.ti-2 {
+    text-align: center;
+    text-decoration: none;
+    list-style: none;
+}
+a{
+    color: var(--manteiga);
+}
+
+h3{
+    color: var(--rosa);
+}
